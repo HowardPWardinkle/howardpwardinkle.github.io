@@ -24,6 +24,7 @@ Usually I'll make about a dozen cards for Christmas for friends and worthy famil
 
 | Year | Subject                                                                              |
 | ---- | ------------------------------------------------------------------------------------ |
+| 2026 | [Snowman](/2026/11/28/xmas.html)                                                     |
 | 2025 | [Penguins](/2025/11/20/december.html)                                                |
 | 2024 | [Mittens](/2024/11/25/december.html)                                                 |
 | 2023 | [Nutcracker](/2023/11/17/december.html)                                              |
@@ -33,7 +34,7 @@ Usually I'll make about a dozen cards for Christmas for friends and worthy famil
 | 2019 | Gnomes                                                                               |
 | 2018 | Christmas tree V                                                                     |
 | 2017 | OA winter scene                                                                      |
-| 2016 | Snow man ([photo](/2023/11/17/december.html#christmas-card) in Dec 2023)             |
+| 2016 | Snowman ([photo](/2023/11/17/december.html#christmas-card) in Dec 2023)              |
 | 2015 | Spiral Tree                                                                          |
 | 2014 | Digitized Santa head with pipe                                                       |
 | 2013 | Fireplace                                                                            |
@@ -58,6 +59,9 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 
 | Month                                       | Topic                       |
 | ------------------------------------------- | --------------------------- |
+| [December](/2026/11/28/december.html)       | Tired again                 |
+| [Birthday](/2026/11/28/birthday.html)       | 🐭 Sculpture garden          |
+| [November](/2026/10/26/november.html)       | The Bee poem                |
 | [October](/2026/09/22/october.html)         | The Bee poem                |
 | [September](/2026/08/26/september.html)     | Study in B&W XI. Pentagrams |
 | [August](/2026/07/23/august.html)           | 🐭 Apollo Space Program      |
