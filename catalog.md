@@ -10,7 +10,7 @@ aside:
 <!--more-->
 This blog started in March of 2021, but I started making pop-up cards regularly in 2013. This page is a list of all the cards I've made. Entries with links are cards that have blog entries.
 
-If my math is correct, as of December, 2024 there are 217 cards in this list (188 entries + 14 combined entries + 14 birthdays in 2013).
+If my math is correct, as of December, 2026 there are 248 cards in this list (220 entries + 14 combined entries + 14 birthdays in 2013).
 
 |     | Recurring Themes  |
 | --- | ----------------- |
@@ -64,6 +64,7 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 | [November](/2026/10/26/november.html)       | The Bee poem                |
 | [October](/2026/09/22/october.html)         | The Bee poem                |
 | [September](/2026/08/26/september.html)     | Study in B&W XI. Pentagrams |
+| September                                   | Howard Jr's Birthday        |
 | [August](/2026/07/23/august.html)           | 🐭 Apollo Space Program      |
 | [July](/2026/06/29/july.html)               | 🐭 Gemini Space Program      |
 | [June](/2026/05/29/june.html)               | 🐭 Mercury Space Program     |

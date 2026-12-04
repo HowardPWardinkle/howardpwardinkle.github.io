@@ -26,6 +26,6 @@ titles:
 # key: page-about
 ---
 
-I've been making monthly pop-up cards for good ol' Mum since 2013 (over 100 as of 2021). This site contains blogs entries about a random sampling of those cards, and how they were made.
+I've been making monthly pop-up cards for good ol' Mum since 2013 (see my [Opus](/catalog.html) for a complete list). This site contains blogs entries about a random sampling of those cards, and how they were made.
 
 <!-- There are no annoying ads on this site, but if you'd like to support it you can [Buy me a coffee ☕](https://www.buymeacoffee.com/hpwardinkle). Thanks! -->
