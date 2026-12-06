@@ -59,8 +59,8 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 
 | Month                                       | Topic                       |
 | ------------------------------------------- | --------------------------- |
-| [December](/2026/11/28/december.html)       | Tired again                 |
-| [Birthday](/2026/11/28/birthday.html)       | 🐭 Sculpture garden          |
+| [December](/2026/12/01/december.html)       | Tired again                 |
+| [Birthday](/2026/12/02/bday.html)           | 🐭 Sculpture garden          |
 | [November](/2026/10/26/november.html)       | The Bee poem                |
 | [October](/2026/09/22/october.html)         | The Bee poem                |
 | [September](/2026/08/26/september.html)     | Study in B&W XI. Pentagrams |

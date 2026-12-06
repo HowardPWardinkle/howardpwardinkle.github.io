@@ -6,6 +6,15 @@
       "version": "3.3"
     }
   },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "DavidAnson.vscode-markdownlint",
+        "yzhang.markdown-all-in-one",
+        "streetsidesoftware.code-spell-checker"
+      ]
+    }
+  },
   "postCreateCommand": "bundle install",
   "forwardPorts": [4000],
   "portsAttributes": {
