@@ -10,7 +10,7 @@ aside:
 <!--more-->
 This blog started in March of 2021, but I started making pop-up cards regularly in 2013. This page is a list of all the cards I've made. Entries with links are cards that have blog entries.
 
-If my math is correct, as of December, 2024 there are 217 cards in this list (188 entries + 14 combined entries + 14 birthdays in 2013).
+If my math is correct, as of December, 2026 there are 248 cards in this list (220 entries + 14 combined entries + 14 birthdays in 2013).
 
 |     | Recurring Themes  |
 | --- | ----------------- |
@@ -24,6 +24,7 @@ Usually I'll make about a dozen cards for Christmas for friends and worthy famil
 
 | Year | Subject                                                                              |
 | ---- | ------------------------------------------------------------------------------------ |
+| 2026 | [Snowman](/2026/11/28/xmas.html)                                                     |
 | 2025 | [Penguins](/2025/11/20/december.html)                                                |
 | 2024 | [Mittens](/2024/11/25/december.html)                                                 |
 | 2023 | [Nutcracker](/2023/11/17/december.html)                                              |
@@ -33,7 +34,7 @@ Usually I'll make about a dozen cards for Christmas for friends and worthy famil
 | 2019 | Gnomes                                                                               |
 | 2018 | Christmas tree V                                                                     |
 | 2017 | OA winter scene                                                                      |
-| 2016 | Snow man ([photo](/2023/11/17/december.html#christmas-card) in Dec 2023)             |
+| 2016 | Snowman ([photo](/2023/11/17/december.html#christmas-card) in Dec 2023)              |
 | 2015 | Spiral Tree                                                                          |
 | 2014 | Digitized Santa head with pipe                                                       |
 | 2013 | Fireplace                                                                            |
@@ -58,8 +59,12 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 
 | Month                                       | Topic                       |
 | ------------------------------------------- | --------------------------- |
+| [December](/2026/12/01/december.html)       | Tired again                 |
+| [Birthday](/2026/12/02/bday.html)           | 🐭 Sculpture garden          |
+| [November](/2026/10/26/november.html)       | The Bee poem                |
 | [October](/2026/09/22/october.html)         | The Bee poem                |
 | [September](/2026/08/26/september.html)     | Study in B&W XI. Pentagrams |
+| September                                   | Howard Jr's Birthday        |
 | [August](/2026/07/23/august.html)           | 🐭 Apollo Space Program      |
 | [July](/2026/06/29/july.html)               | 🐭 Gemini Space Program      |
 | [June](/2026/05/29/june.html)               | 🐭 Mercury Space Program     |
