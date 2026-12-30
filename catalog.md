@@ -55,6 +55,12 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 | 2015 | Seagram's Building     |
 | 2015 | Republic Bank Building |
 
+## 2027
+
+| Month                               | Topic                                  |
+| ----------------------------------- | -------------------------------------- |
+| [January](/2027/12/29/january.html) | 🐱 Do you know where your children are? |
+
 ## 2026
 
 | Month                                       | Topic                       |
