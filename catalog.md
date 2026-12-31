@@ -55,6 +55,12 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 | 2015 | Seagram's Building     |
 | 2015 | Republic Bank Building |
 
+## 2027
+
+| Month                               | Topic                                  |
+| ----------------------------------- | -------------------------------------- |
+| [January](/2026/12/29/january.html) | 🐱 Do you know where your children are? |
+
 ## 2026
 
 | Month                                       | Topic                       |
@@ -180,23 +186,23 @@ Occasionally I'll take a OA pattern from a book of famous buildings and send it 
 
 Covid cards appear. I end up with a total of four, and I hope that's the last of them.
 
-| Month                                       | Topic                                          |
-| ------------------------------------------- | ---------------------------------------------- |
-| Birthday                                    | Snowman 80                                     |
-| December                                    | On the road to recovery. Hitchhiking 🐭         |
-| November                                    | Painting the deck (🐱 in the window)            |
-| October                                     | 🐭Edward Lear limerick, with a balloon          |
-| [Birthday](/2021/12/11/vt.html#senior-year) | VT Birthday                                    |
-| September                                   | 🐭 Election                                     |
-| August                                      | 🦠Covid - Birds of a feather                    |
-| July                                        | Strange Wind by Shel Silverstein               |
-| June                                        | 🐭City mouse, country mouse                     |
-| Mother's Day                                | Hummingbird                                    |
-| May                                         | 🦠Covid - No Exit (🐱 in window)                 |
-| April                                       | Mother Goose, man who wouldn't say his prayers |
-| March                                       | Shamrocks                                      |
-| February                                    | 🐭 🐱 skiing on a cat                            |
-| January                                     | 🐱 Bird peeking at a bird feeder                |
+| Month                                       | Topic                                                                                            |
+| ------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| Birthday                                    | Snowman 80                                                                                       |
+| December                                    | On the road to recovery. Hitchhiking 🐭                                                           |
+| November                                    | Painting the deck (🐱 in the window)  Mentioned in [January 2026 card](/2026/12/29/january.html#design). |
+| October                                     | 🐭Edward Lear limerick, with a balloon                                                            |
+| [Birthday](/2021/12/11/vt.html#senior-year) | VT Birthday                                                                                      |
+| September                                   | 🐭 Election                                                                                       |
+| August                                      | 🦠Covid - Birds of a feather                                                                      |
+| July                                        | Strange Wind by Shel Silverstein                                                                 |
+| June                                        | 🐭City mouse, country mouse                                                                       |
+| Mother's Day                                | Hummingbird                                                                                      |
+| May                                         | 🦠Covid - No Exit (🐱 in window)                                                                   |
+| April                                       | Mother Goose, man who wouldn't say his prayers                                                   |
+| March                                       | Shamrocks                                                                                        |
+| February                                    | 🐭 🐱 skiing on a cat                                                                              |
+| January                                     | 🐱 Bird peeking at a bird feeder                                                                  |
 
 ## 2019
 
